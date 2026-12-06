@@ -23,4 +23,10 @@ public class Farm {
             pens.add(pen);
         }
     }
+    public void accept(Visitor vis){
+        vis.visit(this);
+        for(Pen i : pens){
+            i.accept(vis);
+        }
+    }
 }

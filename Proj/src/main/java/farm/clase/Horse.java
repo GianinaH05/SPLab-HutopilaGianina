@@ -24,4 +24,8 @@ public class Horse {
         System.out.println("  Sport: " + sport);
         photo.print();
     }
+    public int getAge(){return age;}
+    public void accept(Visitor vis){
+        vis.visit(this);
+    }
 }

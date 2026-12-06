@@ -21,5 +21,8 @@ public class Main {
         farm.addPen(pen2);
         farm.addPen(emptyPen);
         farm.print();
+        FarmStatistics visitor = new FarmStatistics();
+        farm.accept(visitor);
+        visitor.printStatistics();
     }
 }

@@ -29,4 +29,7 @@ public class ImageProxy {
         }
         return realImage;
     }
+    public void accept(Visitor vis){
+        vis.visit(this);
+    }
 }
