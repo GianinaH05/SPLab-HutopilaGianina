@@ -28,4 +28,11 @@ public class Pen {
             horses.add(horse);
         }
     }
+    public List<Horse> getHorses(){return horses;}
+    public void accept(Visitor vis){
+        vis.visit(this);
+        for(Horse i : horses){
+            i.accept(vis);
+        }
+    }
 }

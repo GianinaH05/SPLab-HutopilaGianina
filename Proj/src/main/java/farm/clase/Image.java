@@ -26,4 +26,7 @@ public class Image {
     public Image content() {
         return this;
     }
+    public void accept(Visitor vis){
+        vis.visit(this);
+    }
 }
