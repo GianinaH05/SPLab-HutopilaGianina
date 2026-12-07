@@ -38,6 +38,12 @@ public class FarmStatistics implements Visitor{
         }
         return 0;
     }
+
+    public int getTotalAge() {return totalAge;}
+    public int getTotalPens() {return totalPens;}
+    public int getTotalHorses() {return totalHorses;}
+    public int getTotalArea() {return totalArea;}
+
     public void printStatistics(){
         System.out.println("Farm statistics:");
         System.out.println("*** Numarul de tarcuri: " + totalPens);
