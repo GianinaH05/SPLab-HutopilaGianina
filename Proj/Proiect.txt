@@ -1,2 +1,7 @@
 Horse Farm:
 Farm->Pen->Horse->[Breed,Photo,Age,Sport]
+
+Proiectul este despre o ferma de cai, unde o ferma are mai multe tarcuri si un tarc are mai multi cai.
+Fiecare cal are o varsta, o poza, sportul care il practica si rasa.
+
+Aplicatia permite adaugarea unei ferme, adaugarea unu tarc si adaugarea unui cal. Aplicatia are o parte de summary unde se poate vedea statisticile unei ferme selectate. Statisticile includ: numele fermei, numarul de tarcuri, numarul de cai si varsta medie a cailor.
