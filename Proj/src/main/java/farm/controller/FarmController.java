@@ -18,6 +18,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/farms")
+@CrossOrigin(origins = "*")
 public class FarmController {
     private final FarmRepository farmRepository;
     private final PenRepository penRepository;

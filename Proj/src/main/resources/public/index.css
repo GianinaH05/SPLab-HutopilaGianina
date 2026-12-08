@@ -1,0 +1,117 @@
+header {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+#status-banner {
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+}
+
+#status-banner.success {
+    border: 1px solid #34d399;
+}
+
+#status-banner.error {
+    border: 1px solid #f87171;
+}
+
+.summary-controls {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.summary-controls select {
+    margin-bottom: 0;
+}
+
+.summary-controls button {
+    width: auto;
+    white-space: nowrap;
+    margin-bottom: 0;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.stat-box {
+    padding: 0.75rem;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.stat-box strong {
+    display: block;
+    font-size: 1.4rem;
+}
+
+.tree-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.tree-header h2, .tree-header button {
+    margin-bottom: 0;
+}
+
+.pen-node {
+    margin-left: 1.25rem;
+    padding-left: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.horse-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem 0.75rem;
+    margin-top: 0.5rem;
+    border-radius: 6px;
+}
+
+.horse-card img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#horse-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+#horse-form label {
+    margin-bottom: 0;
+}
+
+#horse-form input,
+#horse-form select {
+    margin-top: 0.4rem;
+    margin-bottom: 0;
+}
+
+#horse-form .grid {
+    gap: 1.5rem;
+}
+
+#horse-form button[type="submit"] {
+    width: auto;
+    align-self: flex-start;
+    padding: 0.45rem 1.25rem;
+    font-size: 0.9rem;
+}

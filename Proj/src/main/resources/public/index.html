@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Horse Farm</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<main class="container">
+    <header>
+        <h1>Horse Farm</h1>
+    </header>
+
+    <div id="status-banner" role="alert" hidden></div>
+    <section>
+        <h2>Add Entities</h2>
+        <hr>
+        <div class="grid">
+            <article>
+                <h3>Add Farm</h3>
+                <form id="farm-form">
+                    <label>
+                        Farm Name
+                        <input type="text" id="farm-name" placeholder="e.g., StarShine" required>
+                    </label>
+                    <button type="submit">Add Farm</button>
+                </form>
+            </article>
+            <article>
+                <h3>Add Pen</h3>
+                <form id="pen-form">
+                    <label>
+                        Select Farm
+                        <select id="pen-farm-select" required></select>
+                    </label>
+                    <label>
+                        Area (m²)
+                        <input type="number" id="pen-meters" min="1" placeholder="e.g., 150" required>
+                    </label>
+                    <button type="submit">Add Pen</button>
+                </form>
+            </article>
+            <article>
+                <h3>Add Horse</h3>
+                <form id="horse-form">
+                    <label>
+                        Select Pen
+                        <select id="horse-pen-select" required></select>
+                    </label>
+                    <label>
+                        Name
+                        <input type="text" id="horse-name" placeholder="e.g., Fulger" required>
+                    </label>
+                    <label>
+                        Breed
+                        <input type="text" id="horse-breed" placeholder="e.g., Arabian" required>
+                    </label>
+                    <label>
+                        Age
+                        <input type="number" id="horse-age" min="0" placeholder="6" required>
+                    </label>
+                    <label>
+                        Sport
+                        <input type="text" id="horse-sport" placeholder="Racing" required></label>
+                    <label>
+                        Photo URL
+                        <input type="url" id="horse-photo" placeholder="https://example.com/horse.jpg">
+                    </label>
+                    <button type="submit">Add Horse</button>
+                </form>
+            </article>
+        </div>
+    </section>
+    <section>
+        <h2>Farm Summary</h2>
+        <hr>
+        <article>
+            <div class="summary-controls">
+                <select id="summary-farm-select"></select>
+                <button type="button" id="load-summary-btn">Calculate Summary</button>
+            </div>
+            <div id="summary-result" class="summary-grid"></div>
+        </article>
+    </section>
+    <section>
+        <div class="tree-header">
+            <h2>Farm Hierarchy</h2>
+            <button type="button" class="outline" id="refresh-btn">Refresh Tree</button>
+        </div>
+        <hr>
+        <div id="farm-tree"></div>
+    </section>
+</main>
+
+<script src="index.js"></script>
+</body>
+</html>
